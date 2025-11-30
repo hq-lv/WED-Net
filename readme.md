@@ -1,6 +1,6 @@
-# WAST-Net
+# WED-Net
 
-This repo contains open-source code of WAST-Net.
+This repo contains open-source code of WED-Net.
 
 ## Dependencies
 
@@ -16,14 +16,14 @@ This repo contains open-source code of WAST-Net.
 We have uploaded some demo of the NYC dataset in `data/NYC`.  
 
 ### Example runs
-Here are some example runs for WAST-Net:
+Here are some example runs for WED-Net:
 
-#### Train WAST-Net 
+#### Train WED-Net 
 ```shell
-cd WAST-Net
+cd WED-Net
 python main.py # medel will save at models/wednet/model.pth
 ``` 
-#### Train WAST-Net with causal augmentation
+#### Train WED-Net with causal augmentation
 
 ```shell 
 # get attention maps
